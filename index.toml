@@ -41,6 +41,10 @@ file = "mods/ferritecore-6.0.1-forge.jar"
 hash = "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
 
 [[files]]
+file = "mods/fullbright-1.1.0.jar"
+hash = "04591f2a15380f042c4e6e38c064448bf0f4ee57855f90314571d0c04daf08cf"
+
+[[files]]
 file = "mods/geckolib-forge-1.20.1-4.8.6 (1).jar"
 hash = "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019"
 
