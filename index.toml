@@ -1,2 +1,69 @@
 hash-format = "sha256"
-files = []
+
+[[files]]
+file = "mods/SlashBlade-1.20.1-0.1.2.jar"
+hash = "5d792f93f70d111275d60d6b1979436e4cc08847076003b1d7ca89235e4d57a7"
+
+[[files]]
+file = "mods/StorageDrawers-forge-1.20.1-12.15.1.jar"
+hash = "5b9fc30a0c7988292bf169ce4a1379f304c97cda3fc7a226d98c2faeac0c07b8"
+
+[[files]]
+file = "mods/[1.20.1][forge47.1.0]mod_CutAllSMP_v2.5.2.jar"
+hash = "2d6a59ef9afeadedfe1938e3dc2e191429f1d6f574f752a8910004f0bc0a76b3"
+
+[[files]]
+file = "mods/[1.20.1][forge47.1.0]mod_DigAllSMP_v2.3.3.jar"
+hash = "c8a43df8ce3ce832352440cf7e49c85fca27a16b67167e42539d5965c977ecab"
+
+[[files]]
+file = "mods/[1.20.1][forge47.1.0]mod_MineAllSMP_v2.6.6.jar"
+hash = "7e6fbb15eb4b0a99e8c539b1d0e0b4aa89d26871974ca9e7e49d61ac0709d30c"
+
+[[files]]
+file = "mods/appleskin-forge-mc1.20.1-2.5.1.jar"
+hash = "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426"
+
+[[files]]
+file = "mods/embeddium-0.3.31+mc1.20.1.jar"
+hash = "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
+
+[[files]]
+file = "mods/entityculling-forge-1.12.2-mc1.20.1.jar"
+hash = "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d"
+
+[[files]]
+file = "mods/ferritecore-6.0.1-forge.jar"
+hash = "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+
+[[files]]
+file = "mods/geckolib-forge-1.20.1-4.8.6 (1).jar"
+hash = "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019"
+
+[[files]]
+file = "mods/jei-1.20.1-forge-15.75.0.244.jar"
+hash = "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c"
+
+[[files]]
+file = "mods/jmsharedmaps-1.8-1.20.1-forge.jar"
+hash = "c7cc3e128cc08375cf844a1eda5799c9680ed8f02fdc289a81ea54a649b80415"
+
+[[files]]
+file = "mods/journeymap-forge-1.20.1-6.0.8.jar"
+hash = "8339f7215bfb7de44f90cac02dafdbb65d0cf2e0cc024638e1db1afcdfa591bd"
+
+[[files]]
+file = "mods/mezz_config-1.20.1-forge-0.7.1.jar"
+hash = "e7321d592293a09461f3a7dbc19d46f790c7ada63931e6f986cede87dbcbea1c"
+
+[[files]]
+file = "mods/mowziesmobs-1.8.2.jar"
+hash = "e8ce1768cda6f1e1fadd2321c92921b473bd0cee45ba4b8387fb30f8326cb31c"
+
+[[files]]
+file = "mods/oculus-mc1.20.1-1.8.0.jar"
+hash = "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
+
+[[files]]
+file = "mods/twilightforest-1.20.1-4.3.2508-universal.jar"
+hash = "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778"
