@@ -1,7 +1,7 @@
 hash-format = "sha256"
 
 [[files]]
-file = "EasyEmerald-Forge-1.20.1-1.5.8.jar"
+file = "mods/EasyEmerald-Forge-1.20.1-1.5.8.jar"
 hash = "7f3f5ccc7cc464e11004193cbe9ef78b4396e0c79069e08d8481ba706bc84cc5"
 
 [[files]]
@@ -69,9 +69,9 @@ file = "mods/oculus-mc1.20.1-1.8.0.jar"
 hash = "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
 
 [[files]]
-file = "mods/twilightforest-1.20.1-4.3.2508-universal.jar"
-hash = "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778"
+file = "mods/pamhc2crops-1.20-1.0.3.jar"
+hash = "81f743457e1cdd9a3061e23be094920562fd1c57cf29e78cf77a71c1f27da4f0"
 
 [[files]]
-file = "pamhc2crops-1.20-1.0.3.jar"
-hash = "81f743457e1cdd9a3061e23be094920562fd1c57cf29e78cf77a71c1f27da4f0"
+file = "mods/twilightforest-1.20.1-4.3.2508-universal.jar"
+hash = "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778"
