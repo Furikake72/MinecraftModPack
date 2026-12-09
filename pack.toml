@@ -1,12 +1,12 @@
 name = "FURIKAKE Packs"
 author = "FURIKAKE"
-version = "1.0.0"
+version = "1.0.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e031e9714718bbca6add7208a406f195ae73009bc17ff48d5a4a79aaf3c6147f"
+hash = "63e84019e9a6108835beeb3c41ced786850033f749544e40e97a83246c099158"
 
 [versions]
 forge = "47.4.16"

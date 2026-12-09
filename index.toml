@@ -5,6 +5,14 @@ file = "mods/EasyEmerald-Forge-1.20.1-1.5.8.jar"
 hash = "7f3f5ccc7cc464e11004193cbe9ef78b4396e0c79069e08d8481ba706bc84cc5"
 
 [[files]]
+file = "mods/FasterLadderClimbing-1.20.1-0.2.10.jar"
+hash = "8e149947ddbe3216bb582771a0353ebb54b1b9b21f000abd7bd18893786b754f"
+
+[[files]]
+file = "mods/InventoryProfilesNext-forge-1.20-1.10.20.jar"
+hash = "2f664f23ed031f6cfacce01b0461c450e2248435936cb6b7e2e0463c6ec56343"
+
+[[files]]
 file = "mods/SlashBlade-1.20.1-0.1.2.jar"
 hash = "5d792f93f70d111275d60d6b1979436e4cc08847076003b1d7ca89235e4d57a7"
 
@@ -29,6 +37,10 @@ file = "mods/appleskin-forge-mc1.20.1-2.5.1.jar"
 hash = "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426"
 
 [[files]]
+file = "mods/chunkloaders-1.2.9-forge-mc1.20.1.jar"
+hash = "c2dcafcf63a4141f97e512a2b1c352de918a3e0b915e20d0c1496513235331ce"
+
+[[files]]
 file = "mods/embeddium-0.3.31+mc1.20.1.jar"
 hash = "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
 
@@ -49,6 +61,10 @@ file = "mods/geckolib-forge-1.20.1-4.8.6 (1).jar"
 hash = "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019"
 
 [[files]]
+file = "mods/ironfurnaces-1.20.1-4.1.8.jar"
+hash = "e457052522cef1f8644b6929a64eab96de04ce9e6e32a715f1d68d79da26d66b"
+
+[[files]]
 file = "mods/jei-1.20.1-forge-15.75.0.244.jar"
 hash = "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c"
 
@@ -59,6 +75,14 @@ hash = "c7cc3e128cc08375cf844a1eda5799c9680ed8f02fdc289a81ea54a649b80415"
 [[files]]
 file = "mods/journeymap-forge-1.20.1-6.0.8.jar"
 hash = "8339f7215bfb7de44f90cac02dafdbb65d0cf2e0cc024638e1db1afcdfa591bd"
+
+[[files]]
+file = "mods/kotlinforforge-4.10.0-all.jar"
+hash = "dfd1ce585e91cf99f30cab74dd99d7401300e4fdf03f0df81376d73e3ee06cc7"
+
+[[files]]
+file = "mods/libIPN-forge-1.20-4.0.2.jar"
+hash = "cb96fa15eddc74c243677f7f5b6e3ecaa87bb33f4854ae0353646f304058add6"
 
 [[files]]
 file = "mods/mezz_config-1.20.1-forge-0.7.1.jar"
@@ -75,6 +99,18 @@ hash = "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
 [[files]]
 file = "mods/pamhc2crops-1.20-1.0.3.jar"
 hash = "81f743457e1cdd9a3061e23be094920562fd1c57cf29e78cf77a71c1f27da4f0"
+
+[[files]]
+file = "mods/scarecrowsterritory-1.1.12-forge-mc1.20.4.jar"
+hash = "0ac14811ae6910adcc6943da89552ed17025dc351372c6cf29a373eedb7f42e2"
+
+[[files]]
+file = "mods/supermartijn642configlib-1.1.8-forge-mc1.20.jar"
+hash = "bea425ef7e9cd27a7fc0f4b89e00cbd0a1ee050f071ecaa9f28f7238f400f0a3"
+
+[[files]]
+file = "mods/supermartijn642corelib-1.1.27-forge-mc1.20.1.jar"
+hash = "530442a5ec6564c0b998e245acdb2ec9030fa61221c104206db4d168656db6f8"
 
 [[files]]
 file = "mods/twilightforest-1.20.1-4.3.2508-universal.jar"
