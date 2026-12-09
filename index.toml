@@ -13,6 +13,10 @@ file = "mods/InventoryProfilesNext-forge-1.20-1.10.20.jar"
 hash = "2f664f23ed031f6cfacce01b0461c450e2248435936cb6b7e2e0463c6ec56343"
 
 [[files]]
+file = "mods/Jade-1.20.1-Forge-11.13.3.jar"
+hash = "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4"
+
+[[files]]
 file = "mods/SlashBlade-1.20.1-0.1.2.jar"
 hash = "5d792f93f70d111275d60d6b1979436e4cc08847076003b1d7ca89235e4d57a7"
 
@@ -37,8 +41,16 @@ file = "mods/appleskin-forge-mc1.20.1-2.5.1.jar"
 hash = "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426"
 
 [[files]]
+file = "mods/carryon-forge-1.20.1-2.1.2.7.jar"
+hash = "d7470921fc5ff988788d43409083f62478aecc91f4b81d7e6b63c80c933d4613"
+
+[[files]]
 file = "mods/chunkloaders-1.2.9-forge-mc1.20.1.jar"
 hash = "c2dcafcf63a4141f97e512a2b1c352de918a3e0b915e20d0c1496513235331ce"
+
+[[files]]
+file = "mods/corpse-forge-1.20.1-1.0.23.jar"
+hash = "8d77c5fc8dc981c750a8e66d4665f055457f748f0ce49a303d9bc50347bdbf7c"
 
 [[files]]
 file = "mods/embeddium-0.3.31+mc1.20.1.jar"
@@ -47,10 +59,6 @@ hash = "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
 [[files]]
 file = "mods/entityculling-forge-1.12.2-mc1.20.1.jar"
 hash = "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d"
-
-[[files]]
-file = "mods/ferritecore-6.0.1-forge.jar"
-hash = "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
 
 [[files]]
 file = "mods/fullbright-1.1.0.jar"
@@ -89,6 +97,10 @@ file = "mods/mezz_config-1.20.1-forge-0.7.1.jar"
 hash = "e7321d592293a09461f3a7dbc19d46f790c7ada63931e6f986cede87dbcbea1c"
 
 [[files]]
+file = "mods/modernfix-forge-5.28.9+mc1.20.1.jar"
+hash = "2f328aac0c3f1610cb09ee1d995d20b744b0fecf2b213502bb64a179ba7bb23a"
+
+[[files]]
 file = "mods/mowziesmobs-1.8.2.jar"
 hash = "e8ce1768cda6f1e1fadd2321c92921b473bd0cee45ba4b8387fb30f8326cb31c"
 
@@ -99,6 +111,18 @@ hash = "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
 [[files]]
 file = "mods/pamhc2crops-1.20-1.0.3.jar"
 hash = "81f743457e1cdd9a3061e23be094920562fd1c57cf29e78cf77a71c1f27da4f0"
+
+[[files]]
+file = "mods/pamhc2foodcore-1.20.4-1.0.5.jar"
+hash = "1f18655d5eeea99eeccf0d9d458dbf88d6b59c1a9f00c17e322db8d55a54ed5b"
+
+[[files]]
+file = "mods/pamhc2foodextended-1.20.4-1.0.1.jar"
+hash = "3cead8bebf7bf4b0d690ee3887da58a1941c92d197826be1f54bbae942e408bd"
+
+[[files]]
+file = "mods/pamhc2trees-1.20-1.0.2.jar"
+hash = "69e0c722c786b78aea299e7faf27991e6533a671a66f281fb5ced279eb31b0dd"
 
 [[files]]
 file = "mods/scarecrowsterritory-1.1.12-forge-mc1.20.4.jar"
