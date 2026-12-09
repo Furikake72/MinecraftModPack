@@ -61,6 +61,10 @@ file = "mods/entityculling-forge-1.12.2-mc1.20.1.jar"
 hash = "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d"
 
 [[files]]
+file = "mods/ferritecore-6.0.1-forge.jar"
+hash = "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+
+[[files]]
 file = "mods/fullbright-1.1.0.jar"
 hash = "04591f2a15380f042c4e6e38c064448bf0f4ee57855f90314571d0c04daf08cf"
 
