@@ -133,6 +133,10 @@ file = "mods/scarecrowsterritory-1.1.12-forge-mc1.20.4.jar"
 hash = "0ac14811ae6910adcc6943da89552ed17025dc351372c6cf29a373eedb7f42e2"
 
 [[files]]
+file = "mods/spark-1.10.53-forge.jar"
+hash = "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed"
+
+[[files]]
 file = "mods/supermartijn642configlib-1.1.8-forge-mc1.20.jar"
 hash = "bea425ef7e9cd27a7fc0f4b89e00cbd0a1ee050f071ecaa9f28f7238f400f0a3"
 
