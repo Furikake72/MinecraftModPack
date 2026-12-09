@@ -53,6 +53,10 @@ file = "mods/corpse-forge-1.20.1-1.0.23.jar"
 hash = "8d77c5fc8dc981c750a8e66d4665f055457f748f0ce49a303d9bc50347bdbf7c"
 
 [[files]]
+file = "mods/datadrivenvillagers-forge-mc1.20.1-1.0.0.jar"
+hash = "2a799213399c7382c52831adfbc9169bee087316d50bd5f2f0c50af6c41b6ba4"
+
+[[files]]
 file = "mods/embeddium-0.3.31+mc1.20.1.jar"
 hash = "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
 
@@ -143,3 +147,7 @@ hash = "530442a5ec6564c0b998e245acdb2ec9030fa61221c104206db4d168656db6f8"
 [[files]]
 file = "mods/twilightforest-1.20.1-4.3.2508-universal.jar"
 hash = "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778"
+
+[[files]]
+file = "mods/villagertradingplus-forge-mc1.20.1-1.1.1.jar"
+hash = "cc90af84a22be12814da2d090bf43ae28d11555e5687e9556bec4ad8fe53028c"
