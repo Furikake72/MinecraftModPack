@@ -1,6 +1,34 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/datadrivenvillagers/professions/README.txt"
+hash = "2866524a5b1d8dad53384611c2592c5342bee0484e9cda20c919a06df8e0015b"
+
+[[files]]
+file = "config/datadrivenvillagers/professions/chef.json"
+hash = "fb97a432daefbc0bbe80c27ff0f8735d91f60ea1b015b9c036b67c31f7cd0a10"
+
+[[files]]
+file = "config/datadrivenvillagers/professions/example_baker.json"
+hash = "36e2eff91a62a2eeba6d3b63b186c0b3f119a7fb2c53e2d9e78d937c2a75ed71"
+
+[[files]]
+file = "config/datadrivenvillagers/professions/example_baker.png"
+hash = "864d6d7570df9e96d3a7e357823307f32611298c172317e934c679767a6ceef1"
+
+[[files]]
+file = "config/datadrivenvillagers/professions/katanakaji.json"
+hash = "6b2e9647faa6761ec206f66277078b60f49527cb43c21dc14d906056e5351fd1"
+
+[[files]]
+file = "config/datadrivenvillagers/professions/katanakaji.png"
+hash = "21ad9af499d82c854e9937892b5fecebceb7c5c97ac0349407ecc3b837ae42b9"
+
+[[files]]
+file = "config/villagertradingplus/villagertradingplus-1.0-config.json5"
+hash = "7693bc12cb99ae399db9c9719a14e4d20c1a0a90e755ce5ac1fe6cb21af34970"
+
+[[files]]
 file = "mods/EasyEmerald-Forge-1.20.1-1.5.8.jar"
 hash = "7f3f5ccc7cc464e11004193cbe9ef78b4396e0c79069e08d8481ba706bc84cc5"
 

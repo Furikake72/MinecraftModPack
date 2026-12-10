@@ -1,0 +1,11 @@
+{
+  "workstation": "minecraft:structure_block",
+  "display_name": "Baker",
+  "texture": "example_baker.png",
+  "hat": "none",
+  "work_sound": "minecraft:entity.villager.work_farmer",
+  "gatherable_items": ["minecraft:wheat", "minecraft:bread"],
+  "secondary_job_sites": ["minecraft:cake"],
+  "ticket_count": 1,
+  "search_distance": 1
+}
