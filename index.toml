@@ -22,7 +22,7 @@ hash = "6b2e9647faa6761ec206f66277078b60f49527cb43c21dc14d906056e5351fd1"
 
 [[files]]
 file = "config/datadrivenvillagers/professions/katanakaji.png"
-hash = "21ad9af499d82c854e9937892b5fecebceb7c5c97ac0349407ecc3b837ae42b9"
+hash = "c34abb50eecea0c78257284851b424254383ed4e40f4b22ce1e0bc29c7d527a1"
 
 [[files]]
 file = "config/villagertradingplus/villagertradingplus-1.0-config.json5"
