@@ -29,6 +29,30 @@ file = "config/villagertradingplus/villagertradingplus-1.0-config.json5"
 hash = "7693bc12cb99ae399db9c9719a14e4d20c1a0a90e755ce5ac1fe6cb21af34970"
 
 [[files]]
+file = "kubejs/README.txt"
+hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/login_coin.png"
+hash = "7b023073b81c5b2ab0f5536dafe6407b808619f6e13841486e4c5407803dcaf3"
+
+[[files]]
+file = "kubejs/client_scripts/example.js"
+hash = "152019ed6e0410a82805a95ea10f1ad1a17beaf2b50864d89b8fa9d172129ac7"
+
+[[files]]
+file = "kubejs/config/client.properties"
+hash = "c6c97b5ebcc14f69d6497208f998d9e54010b155dc446995d44c53f394ec0953"
+
+[[files]]
+file = "kubejs/config/common.properties"
+hash = "2c2bc9096b4579a1e7b8441a2dfbdb7a4bffd8380ffad571261b8b81444b2b3c"
+
+[[files]]
+file = "kubejs/startup_scripts/login_coin.js"
+hash = "446686c9bddfa179c51a8650d7188da993830cbb102c0ac296b014f541dd9568"
+
+[[files]]
 file = "mods/EasyEmerald-Forge-1.20.1-1.5.8.jar"
 hash = "7f3f5ccc7cc464e11004193cbe9ef78b4396e0c79069e08d8481ba706bc84cc5"
 
@@ -67,6 +91,10 @@ hash = "7e6fbb15eb4b0a99e8c539b1d0e0b4aa89d26871974ca9e7e49d61ac0709d30c"
 [[files]]
 file = "mods/appleskin-forge-mc1.20.1-2.5.1.jar"
 hash = "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426"
+
+[[files]]
+file = "mods/architectury-9.2.14-forge.jar"
+hash = "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
 
 [[files]]
 file = "mods/carryon-forge-1.20.1-2.1.2.7.jar"
@@ -125,6 +153,10 @@ file = "mods/kotlinforforge-4.10.0-all.jar"
 hash = "dfd1ce585e91cf99f30cab74dd99d7401300e4fdf03f0df81376d73e3ee06cc7"
 
 [[files]]
+file = "mods/kubejs-forge-2001.6.5-build.26.jar"
+hash = "1769312192fbf9d72f45054ba61130523bfb471b5f480a4bff8c210ec09400bb"
+
+[[files]]
 file = "mods/libIPN-forge-1.20-4.0.2.jar"
 hash = "cb96fa15eddc74c243677f7f5b6e3ecaa87bb33f4854ae0353646f304058add6"
 
@@ -161,6 +193,10 @@ file = "mods/pamhc2trees-1.20-1.0.2.jar"
 hash = "69e0c722c786b78aea299e7faf27991e6533a671a66f281fb5ced279eb31b0dd"
 
 [[files]]
+file = "mods/rhino-forge-2001.2.3-build.10.jar"
+hash = "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6"
+
+[[files]]
 file = "mods/scarecrowsterritory-1.1.12-forge-mc1.20.4.jar"
 hash = "0ac14811ae6910adcc6943da89552ed17025dc351372c6cf29a373eedb7f42e2"
 
@@ -179,3 +215,7 @@ hash = "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778"
 [[files]]
 file = "mods/villagertradingplus-forge-mc1.20.1-1.1.1.jar"
 hash = "cc90af84a22be12814da2d090bf43ae28d11555e5687e9556bec4ad8fe53028c"
+
+[[files]]
+file = "mods/voicechat-forge-1.20.1-2.6.27.jar"
+hash = "cda9ffd55a05a319a3150e58825914b280e63aff06f9601c88ec4fd700c1c834"
