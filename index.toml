@@ -161,6 +161,10 @@ file = "mods/libIPN-forge-1.20-4.0.2.jar"
 hash = "cb96fa15eddc74c243677f7f5b6e3ecaa87bb33f4854ae0353646f304058add6"
 
 [[files]]
+file = "mods/logincoinshop-1.3.0.jar"
+hash = "ed11898d6d5fb2b9d858b1b6567e7d44a7059d8bb3a0f40e7f7f85fbac27f0b8"
+
+[[files]]
 file = "mods/mezz_config-1.20.1-forge-0.7.1.jar"
 hash = "e7321d592293a09461f3a7dbc19d46f790c7ada63931e6f986cede87dbcbea1c"
 
