@@ -57,6 +57,10 @@ file = "mods/EasyEmerald-Forge-1.20.1-1.5.8.jar"
 hash = "7f3f5ccc7cc464e11004193cbe9ef78b4396e0c79069e08d8481ba706bc84cc5"
 
 [[files]]
+file = "mods/EconomyMOD-1.0.0.jar"
+hash = "34891394bfbcad721781167e111e2cb2e8957618cc51789f7d899cbcb7102b4d"
+
+[[files]]
 file = "mods/FasterLadderClimbing-1.20.1-0.2.10.jar"
 hash = "8e149947ddbe3216bb582771a0353ebb54b1b9b21f000abd7bd18893786b754f"
 
@@ -159,10 +163,6 @@ hash = "1769312192fbf9d72f45054ba61130523bfb471b5f480a4bff8c210ec09400bb"
 [[files]]
 file = "mods/libIPN-forge-1.20-4.0.2.jar"
 hash = "cb96fa15eddc74c243677f7f5b6e3ecaa87bb33f4854ae0353646f304058add6"
-
-[[files]]
-file = "mods/logincoinshop-1.3.0.jar"
-hash = "ed11898d6d5fb2b9d858b1b6567e7d44a7059d8bb3a0f40e7f7f85fbac27f0b8"
 
 [[files]]
 file = "mods/mezz_config-1.20.1-forge-0.7.1.jar"
