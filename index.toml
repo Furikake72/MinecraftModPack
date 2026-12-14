@@ -49,8 +49,8 @@ file = "mods/EasyEmerald-Forge-1.20.1-1.5.8.jar"
 hash = "7f3f5ccc7cc464e11004193cbe9ef78b4396e0c79069e08d8481ba706bc84cc5"
 
 [[files]]
-file = "mods/EconomyMOD-1.0.0.jar"
-hash = "4fa0df7ac9206a6c0d2aa90b00c8556d585a1c9dc55f7184fb09d3ab4df9060d"
+file = "mods/EconomyMOD-1.1.0.jar"
+hash = "2cd29639e5e5510f47e8e7394c7022ccd5be93e98ae5703ff2985ba8e2a96510"
 
 [[files]]
 file = "mods/FasterLadderClimbing-1.20.1-0.2.10.jar"
