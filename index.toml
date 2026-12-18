@@ -213,10 +213,6 @@ file = "mods/solapplepie-1.20.1-2.3.0.jar"
 hash = "c45a062a6724a88ac8684d43bbcb38bf43079094ad954f9bda2f8cf134012818"
 
 [[files]]
-file = "mods/solcarrot-1.20.1-1.15.1.jar"
-hash = "629d6744c8d856c51c74c66eba4c252c6d62d392dbaf5b24ea690cd8f081e679"
-
-[[files]]
 file = "mods/solwarly-1.20.1-1.0.1.jar"
 hash = "7b22da7a2aa6e90704004031262498ee720f6273bf8b78b9e5d3cc1800bdcac1"
 
