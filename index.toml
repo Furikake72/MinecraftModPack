@@ -49,8 +49,8 @@ file = "mods/EasyEmerald-Forge-1.20.1-1.5.8.jar"
 hash = "7f3f5ccc7cc464e11004193cbe9ef78b4396e0c79069e08d8481ba706bc84cc5"
 
 [[files]]
-file = "mods/EconomyMOD-2.0.0.jar"
-hash = "ee8d1b896a94176b73ff90a0952dd8de9f046154446a18deff5afa0bc43c76a1"
+file = "mods/EconomyMOD-2.1.1.jar"
+hash = "9ee5363fc8b04398c3fa734e8ee5e94c432cc586954a48ae29da80f2877b9801"
 
 [[files]]
 file = "mods/FasterLadderClimbing-1.20.1-0.2.10.jar"
@@ -89,6 +89,10 @@ file = "mods/appleskin-forge-mc1.20.1-2.5.1.jar"
 hash = "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426"
 
 [[files]]
+file = "mods/architectury-9.2.14-forge (1).jar"
+hash = "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+
+[[files]]
 file = "mods/architectury-9.2.14-forge.jar"
 hash = "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
 
@@ -119,6 +123,10 @@ hash = "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d"
 [[files]]
 file = "mods/ferritecore-6.0.1-forge.jar"
 hash = "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+
+[[files]]
+file = "mods/foodtweaker-fabric-1.0.0.jar"
+hash = "e4ecc681c5bb4fb45c4c884468f0a4ef9f0e6fd2a488777594473cd074c8ce04"
 
 [[files]]
 file = "mods/fullbright-1.1.0.jar"
@@ -189,6 +197,10 @@ file = "mods/pamhc2trees-1.20-1.0.2.jar"
 hash = "69e0c722c786b78aea299e7faf27991e6533a671a66f281fb5ced279eb31b0dd"
 
 [[files]]
+file = "mods/quality_food-1.20.1-2.5.0-all.jar"
+hash = "be5f9a2b2fcedc08353622b45ace115413209de8de7b2e777c2dc212280ca7f1"
+
+[[files]]
 file = "mods/rhino-forge-2001.2.3-build.10.jar"
 hash = "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6"
 
@@ -215,6 +227,10 @@ hash = "235582244381b4c84840225065e342f32f1067eefd2e75501dd5e79aaab80b6b"
 [[files]]
 file = "mods/sophisticatedcore-1.20.1-1.5.47.2523.jar"
 hash = "56caac9bbfe07c5e80108f9cc28561c702e9c35e45f9c41f8b42f5bcbde43259"
+
+[[files]]
+file = "mods/sound-physics-remastered-forge-1.20.1-1.4.10.jar"
+hash = "57ce3c7d5abe724d9fb82f3d068b7717a56b94b7d3ea98f90a2f9ca61c8f57b1"
 
 [[files]]
 file = "mods/supermartijn642configlib-1.1.8-forge-mc1.20.jar"
