@@ -125,8 +125,8 @@ file = "mods/ferritecore-6.0.1-forge.jar"
 hash = "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
 
 [[files]]
-file = "mods/foodtweaker-fabric-1.0.0.jar"
-hash = "e4ecc681c5bb4fb45c4c884468f0a4ef9f0e6fd2a488777594473cd074c8ce04"
+file = "mods/foodtweaker-forge-1.0.0.jar"
+hash = "3daf64f362c2201fb46aa51c3886366a8881e74560846627725bdcb9fe3d91cc"
 
 [[files]]
 file = "mods/fullbright-1.1.0.jar"
