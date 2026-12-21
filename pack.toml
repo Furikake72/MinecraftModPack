@@ -1,6 +1,6 @@
 name = "FURIKAKE Packs"
 author = "FURIKAKE"
-version = "2.0.4"
+version = "2.0.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
